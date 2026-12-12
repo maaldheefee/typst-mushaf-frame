@@ -1,0 +1,12 @@
+[package]
+name = "mushaf-frame"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Hassaan Abdul Razzaq"]
+license = "MIT"
+description = "Ornamental 9-slice Mushaf border frame and dividers with customizable color themes for Typst."
+repository = "https://github.com/maaldheefee/typst-mushaf-frame"
+keywords = ["mushaf", "quran", "islamic", "border", "frame", "ornament", "9-slice"]
+categories = ["layout", "components"]
+compiler = "0.13.0"
+exclude = ["examples/*", "tests/*"]
